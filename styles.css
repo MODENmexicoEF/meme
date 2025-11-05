@@ -1,0 +1,66 @@
+/* 1. Configuración global */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  
+  /* Fondo negro que cubre toda la página */
+  background-color: #000; 
+  
+  /* Usamos Flexbox para centrar el meme perfectamente */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Fuente base para el texto */
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+}
+
+/* 2. El marco del meme */
+.meme-frame {
+  /* Fondo negro DENTRO del marco */
+  background-color: #000;
+  
+  /* El "ligero marco blanco" que pediste */
+  border: 2px solid #fff;
+  
+  /* Espacio entre el borde blanco y el contenido (imagen/texto) */
+  padding: 25px;
+  
+  /* Centra el texto de abajo */
+  text-align: center;
+  
+  /* Un ancho máximo para que no se estire demasiado en pantallas grandes */
+  max-width: 80vw;
+}
+
+/* 3. La imagen dentro del marco */
+.meme-image {
+  /* Asegura que la imagen no se salga del marco */
+  display: block;
+  max-width: 100%;
+  height: auto;
+  
+  /* Espacio entre la imagen y el texto */
+  margin-bottom: 20px;
+}
+
+/* 4. Estilos de texto (para el formato 'antiguo') */
+.meme-text {
+  margin: 0;
+  padding: 0;
+}
+
+.title {
+  font-size: 2.2em; /* Un poco más grande */
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 1.5em; /* Un poco más pequeño */
+  /* Nota: en este estilo, el subtítulo no suele ser itálico */
+}
